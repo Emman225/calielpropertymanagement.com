@@ -1,0 +1,6 @@
+{
+  "name": "Caliel Property Management",
+  "description": "Portail haut de gamme et maquette de gestion immobilière de prestige et de services immobiliers en Côte d'Ivoire.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
